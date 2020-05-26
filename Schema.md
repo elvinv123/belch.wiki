@@ -3,9 +3,10 @@
 # users
 | column name  | data type | details  |
 | ------------- | ------------- | ------------- |
-| id  | integer  | primary key, not null  |
-| name  | string  | not null  |
+| id  | integer  | primary key, not null |
+| name  | string  | not null |
 | email | string  | not null, indexed, unique  |
+| location | string  | not null |
 | password_digest  | string  | not null  |
 | session_token  | string  | not null, indexed, unique |
 | created_at  | datetime  | not null  |
