@@ -19,6 +19,7 @@
 | column name  | data type | details  |
 | ------------- | ------------- | ------------- |
 | id  | integer  | primary key, not null  |
+| rating  | float  | not null  |
 | body  | string  | not null  |
 | author_id | integer  | not null, indexed, foreign key, unique |
 | business_id  | integer  | not null, indexed, foreign key  |
