@@ -68,10 +68,9 @@
 | column name  | data type | details  |
 | ------------- | ------------- | ------------- |
 | id  | integer  | primary key, not null  |
-| shopping | string | not null |
-| nightlife | string  | not null |
-| automotive | string  | not null  |
-| home_services  | string  | not null  |
-| active_life  | string | not null  |
+| category_id | integer | not null, indexed, foreign key |
+| business_id | integer | not null, indexed, foreign key |
+
+
 
 
