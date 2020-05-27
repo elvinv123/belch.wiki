@@ -4,5 +4,5 @@ Welcome to the belch wiki!
 
 * [MVP list](https://github.com/elvinv123/belch/wiki/MVP-list)
 * [Schema](https://github.com/elvinv123/belch/wiki/Schema)
-[Sample State](https://github.com/elvinv123/belch/wiki/Sample-State)
+* [Sample State](https://github.com/elvinv123/belch/wiki/Sample-State)
 
