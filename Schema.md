@@ -59,11 +59,7 @@
 | column name  | data type | details  |
 | ------------- | ------------- | ------------- |
 | id  | integer  | primary key, not null  |
-| shopping | string | not null |
-| nightlife | string  | not null |
-| automotive | string  | not null  |
-| home_services  | string  | not null  |
-| active_life  | string | not null  |
+| name | string | not null |
 
 # categories_businesses
 | column name  | data type | details  |
